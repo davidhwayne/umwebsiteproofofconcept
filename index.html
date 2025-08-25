@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome to the University of Miami</title>
+	<script src="script/script.js" defer></script>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="script/script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700;800&family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+      }
+      iframe {
+        border: none;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+
+</head>
+<body id="home-page">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="images/U-Short-Logo.png" alt="University of Miami logo" style="max-width: 150px;">
+    <h1>Welcome to the University of Miami</h1>
+
+    <div class="subtitle">Ask the U anything</div>
+	 
+    <span id="rotating-text"><em>How do I apply?</em></span>
+
+ 
+<form id="chat-form">
+  <input id="chat-input" type="text" placeholder="Type your question here">
+  <button type="submit" onclick="location.href='chat.html';">Chat</button>
+</form>
+
+<script>
+  document.getElementById('chat-input').addEventListener('focus', function() {
+    window.location.href = 'chat.html';
+  });
+</script>
+
+
+    <div class="scroll-hint">Scroll down to explore more.</div>
+  </section>
+
+  <!-- Audience Section -->
+  <section class="audiences">
+   <a href="https://welcome.miami.edu/apply-now/index.html" target="_blank" class="card-link">
+  <div class="card">Future Students</div>
+</a>
+
+<a href="https://www.studentaffairs.miami.edu/index.html" target="_blank" class="card-link">
+  <div class="card">Current Students</div>
+</a>
+
+<a href="https://welcome.miami.edu/academics/faculty/index.html" target="_blank" class="card-link">
+  <div class="card">Faculty</div>
+</a>
+
+<a href="https://www.hr.miami.edu/working-at-the-u/" target="_blank" class="card-link">
+  <div class="card">Staff</div>
+</a>
+
+<a href="https://miamihurricanes.com" target="_blank" class="card-link">
+  <div class="card">Athletes &amp; Fans</div>
+</a>
+
+<a href="https://www.hr.miami.edu/careers/index.html" target="_blank" class="card-link">
+  <div class="card">Prospective Employees</div>
+</a>
+
+<a href="https://www.alumni.miami.edu/index.html" target="_blank" class="card-link">
+  <div class="card">Alumni &amp; Friends</div>
+</a>
+
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <h2>Ready to take the next step?</h2>
+   <div class="cta-buttons">
+  <a href="https://welcome.miami.edu/apply-now/index.html" target="_blank" class="cta-button">Apply Now</a>
+  <a href="https://admissions.miami.edu/undergraduate/index.html" target="_blank" class="cta-button">Undergraduate Admission</a>
+  <a href="https://www.grad.miami.edu/graduate-education/a-z-listing-graduate-programs/index.html" target="_blank" class="cta-button">Graduate Programs</a>
+</div>
+  </section>
+
+  <!-- Disclaimer Section -->
+  <section class="disclaimer">
+    Responses from the chat feature above are AI-generated and may not always be accurate. Please verify important information through official University of Miami resources.
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,295 @@
+/* === IMPORTED FONTS === */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700;800&family=Roboto:wght@400;500;700&display=swap');
+
+/* === GLOBAL STYLES === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  color: #000;
+  background-image: url("images/u-home-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* === HERO SECTION === */
+.hero {
+  background-image: url("../images/u-home-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 100px 20px 80px;
+  color: white;
+}
+
+.hero h1 {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+  margin-bottom: 35px;
+}
+
+.subtitle {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 15px;
+  background-color: #f47321;
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+/* === CHAT COMPONENT === */
+.back-home {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.back-home:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+
+
+.chat-container {
+  width: 90%;
+  max-width: 800px;
+  height: 90vh;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: auto;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  background-color: #f47321; /* UM orange */
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+  font-family: 'Open Sans', sans-serif;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+
+.chat-messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  display: block;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 1rem;
+  line-height: 1.4;
+  width: fit-content;
+  max-width: 75%;
+  white-space: pre-wrap;
+  word-break: normal;
+  overflow-wrap: normal;
+  margin-bottom: 15px;
+}
+
+.user {
+  background-color: #8996A0;
+  color: white;
+  margin-left: auto;
+  text-align: right;
+}
+
+.ai {
+  background-color: #fcd9c2; /* Light orange background for contrast */
+  color: #000;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* === CHAT INPUT BAR === */
+.chat-input {
+  display: flex;
+  border-top: 1px solid #ccc;
+  padding: 15px;
+  background: #fafafa;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-right: 10px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.chat-input button {
+  padding: 12px 24px;
+  background-color: #f47321;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+.chat-input button:hover {
+  background-color: #d65e1a;
+}
+
+/* === CHAT FORM (IF OUTSIDE CHAT INPUT BAR) === */
+form#chat-form {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+form#chat-form input {
+  padding: 0 20px;
+  width: 500px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 999px;
+  height: 50px;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+form#chat-form button {
+  padding: 0 28px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  background-color: #005030;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  height: 50px;
+  box-sizing: border-box;
+  cursor: pointer;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+  transition: background-color 0.3s ease;
+}
+
+form#chat-form button:hover {
+  background-color: #003d24;
+}
+
+/* === ROTATING TEXT === */
+#rotating-text {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 550;
+  display: block;
+  margin-bottom: 20px;
+  color: white;
+}
+
+/* === SCROLL HINT === */
+.scroll-hint {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 30px;
+}
+
+/* === AUDIENCE CARDS SECTION === */
+.audiences {
+  background-color: white;
+  padding: 50px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background-color: #e5e5e5;
+  border-radius: 8px;
+  padding: 16px 24px;
+  font-weight: bold;
+  font-family: 'Roboto', sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* === CTA SECTION === */
+.cta-section {
+  background-image: url("../images/u-home-buttons-background.png");
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+}
+
+.cta-section h2 {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.cta-button {
+  background-color: #f47321;
+  color: white;
+  font-weight: bold;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.cta-button:hover {
+  background-color: #d65e1a;
+}
+
+/* === DISCLAIMER === */
+.disclaimer {
+  background-color: white;
+  color: #555;
+  font-style: italic;
+  font-size: 0.9rem;
+  padding: 40px 20px;
+  text-align: center;
+}
